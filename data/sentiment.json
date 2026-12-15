@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-14T19:27:07.629183+00:00",
+  "generated_at": "2026-12-15T23:15:17.703810+00:00",
   "market": {
-    "sentiment": "bullish",
+    "sentiment": "bearish",
     "confidence": 6,
-    "rationale": "Domestic sentiment is supported by cooling inflation figures aiding bonds, positive global cues from Wall Street tech rebounds, and buzz regarding potential LTCG tax reforms, despite weakness in the auto sector."
+    "rationale": "Global cues are negative with major Wall Street selloffs, target cuts by Jefferies and JPMorgan, and falling energy shares, although domestic 10-year yields hit a 3-week low."
   },
   "stocks": {
     "RELIANCE": {
       "sentiment": "bearish",
-      "confidence": 7,
-      "rationale": "Headline indicates Reliance has to pay $1.8 billion to the Indian government regarding the KG-D6 gas dispute, presenting a substantial financial liability."
+      "confidence": 5,
+      "rationale": "Reports highlight headwinds from peaking China demand for oil producers like Reliance Industries."
     },
     "TCS": {
-      "sentiment": "bullish",
-      "confidence": 5,
-      "rationale": "Indian IT stocks are reportedly attracting attention and inflows as global AI trade crowding shows signs of shifting."
-    },
-    "HDFCBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No news available."
+    },
+    "HDFCBANK": {
+      "sentiment": "bearish",
+      "confidence": 4,
+      "rationale": "Asian ADRs traded in the US suffered sharp declines in recent trading, indicating potential selling pressure."
     },
     "ICICIBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "Headline mentions unrelated companies with no direct impact on ICICI Bank."
     },
     "INFY": {
-      "sentiment": "bullish",
-      "confidence": 5,
-      "rationale": "Indian IT sector is gaining positive interest amid rotation out of crowded global AI trades."
+      "sentiment": "neutral",
+      "confidence": 0,
+      "rationale": "No news available."
     },
     "SBIN": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "The reported headline pertains to Japan's SBI Holdings, not State Bank of India."
+      "rationale": "No news available."
     },
     "BHARTIARTL": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No news available."
     },
     "ITC": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No news available."
     },
     "LT": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No news available."
     },
     "AXISBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No news available."
     }
   }
 }
