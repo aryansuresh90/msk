@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-15T23:15:17.703810+00:00",
+  "generated_at": "2026-12-16T14:29:04.664263+00:00",
   "market": {
-    "sentiment": "bearish",
-    "confidence": 6,
-    "rationale": "Global cues are negative with major Wall Street selloffs, target cuts by Jefferies and JPMorgan, and falling energy shares, although domestic 10-year yields hit a 3-week low."
+    "sentiment": "neutral",
+    "confidence": 5,
+    "rationale": "Global cues are mixed with US markets rebounding on an AI trade recovery, balanced by weakness in European luxury equities and mixed domestic listing performances."
   },
   "stocks": {
     "RELIANCE": {
-      "sentiment": "bearish",
-      "confidence": 5,
-      "rationale": "Reports highlight headwinds from peaking China demand for oil producers like Reliance Industries."
+      "sentiment": "neutral",
+      "confidence": 0,
+      "rationale": "No headlines available."
     },
     "TCS": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "HDFCBANK": {
-      "sentiment": "bearish",
-      "confidence": 4,
-      "rationale": "Asian ADRs traded in the US suffered sharp declines in recent trading, indicating potential selling pressure."
+      "sentiment": "neutral",
+      "confidence": 0,
+      "rationale": "Broad Asian ADR market decline headline is not sufficiently company-specific or market-moving."
     },
     "ICICIBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "Headline mentions unrelated companies with no direct impact on ICICI Bank."
+      "rationale": "Research report headline does not relate directly to bank operations or performance."
     },
     "INFY": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "SBIN": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "BHARTIARTL": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "ITC": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "LT": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     },
     "AXISBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No news available."
+      "rationale": "No headlines available."
     }
   }
 }
