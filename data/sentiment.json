@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T14:29:04.664263+00:00",
+  "generated_at": "2026-12-18T09:42:11.493398+00:00",
   "market": {
     "sentiment": "neutral",
     "confidence": 5,
-    "rationale": "Global cues are mixed with US markets rebounding on an AI trade recovery, balanced by weakness in European luxury equities and mixed domestic listing performances."
+    "rationale": "Mixed signals with bond yields under pressure from oil spikes and Fed rate hike concerns, countered by a strengthening rupee and selective stock-specific rallies."
   },
   "stocks": {
     "RELIANCE": {
-      "sentiment": "neutral",
-      "confidence": 0,
-      "rationale": "No headlines available."
+      "sentiment": "bullish",
+      "confidence": 6,
+      "rationale": "Partnered with Repsol and ONGC in a deal to significantly boost Venezuelan crude output, expanding overseas upstream supply access."
     },
     "TCS": {
       "sentiment": "neutral",
@@ -19,12 +19,12 @@
     "HDFCBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "Broad Asian ADR market decline headline is not sufficiently company-specific or market-moving."
+      "rationale": "No headlines available."
     },
     "ICICIBANK": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "Research report headline does not relate directly to bank operations or performance."
+      "rationale": "Headline regarding global oil prices is not relevant to company operations."
     },
     "INFY": {
       "sentiment": "neutral",
@@ -44,7 +44,7 @@
     "ITC": {
       "sentiment": "neutral",
       "confidence": 0,
-      "rationale": "No headlines available."
+      "rationale": "No company-specific headlines available in the stock section."
     },
     "LT": {
       "sentiment": "neutral",
