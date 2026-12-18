@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T09:23:29.287808+00:00",
+  "generated_at": "2026-12-18T09:15:50.072576+00:00",
   "market_regime": "sideways",
   "regime_gate_open": true,
   "regime_detail": {
-    "nifty_ltp": 25642.3,
+    "nifty_ltp": 25777.8,
     "above_sma50": true,
     "above_sma200": true,
-    "india_vix": 14.15,
+    "india_vix": 13.54,
     "vix_ok": true
   },
   "min_confirms_required": 3,
@@ -14,26 +14,7 @@
     {
       "symbol": "APOLLOHOSP",
       "sector": "Healthcare",
-      "ltp": 9609.0,
-      "confluence_passed": false,
-      "confluence_score": 4,
-      "confirms_passed": 3,
-      "categories": {
-        "trend": true,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": true,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "AXISBANK",
-      "sector": "Banking",
-      "ltp": 1430.9000244140625,
+      "ltp": 9677.0,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -52,7 +33,7 @@
     {
       "symbol": "BEL",
       "sector": "Industrials",
-      "ltp": 423.3999938964844,
+      "ltp": 423.1000061035156,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -71,7 +52,7 @@
     {
       "symbol": "CIPLA",
       "sector": "Pharma",
-      "ltp": 1526.0999755859375,
+      "ltp": 1576.5,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -90,7 +71,7 @@
     {
       "symbol": "EICHERMOT",
       "sector": "Auto",
-      "ltp": 8395.5,
+      "ltp": 8439.5,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -109,7 +90,7 @@
     {
       "symbol": "ETERNAL",
       "sector": "Consumer",
-      "ltp": 410.0,
+      "ltp": 413.3500061035156,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -128,7 +109,7 @@
     {
       "symbol": "HDFCBANK",
       "sector": "Banking",
-      "ltp": 875.2000122070312,
+      "ltp": 881.7000122070312,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -147,7 +128,7 @@
     {
       "symbol": "HDFCLIFE",
       "sector": "Insurance",
-      "ltp": 603.3499755859375,
+      "ltp": 600.2999877929688,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -164,37 +145,18 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "HINDUNILVR",
-      "sector": "FMCG",
-      "ltp": 2168.10009765625,
+      "symbol": "HINDALCO",
+      "sector": "Metals",
+      "ltp": 937.75,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
       "categories": {
         "trend": true,
         "breakout_volume": false,
-        "momentum": false,
+        "momentum": true,
         "relative_strength": true,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "INDIGO",
-      "sector": "Aviation",
-      "ltp": 5722.5,
-      "confluence_passed": false,
-      "confluence_score": 4,
-      "confirms_passed": 3,
-      "categories": {
-        "trend": true,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": true,
-        "trend_strength": true,
+        "trend_strength": false,
         "sentiment": true
       },
       "sentiment": "no sentiment data",
@@ -204,7 +166,7 @@
     {
       "symbol": "KOTAKBANK",
       "sector": "Banking",
-      "ltp": 519.3499755859375,
+      "ltp": 525.4500122070312,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -223,26 +185,7 @@
     {
       "symbol": "LT",
       "sector": "Infra",
-      "ltp": 4289.5,
-      "confluence_passed": false,
-      "confluence_score": 4,
-      "confirms_passed": 3,
-      "categories": {
-        "trend": true,
-        "breakout_volume": false,
-        "momentum": true,
-        "relative_strength": false,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "sector": "Healthcare",
-      "ltp": 1123.5999755859375,
+      "ltp": 4340.7998046875,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -259,9 +202,47 @@
       "blocked_reasons": []
     },
     {
+      "symbol": "MAXHEALTH",
+      "sector": "Healthcare",
+      "ltp": 1137.199951171875,
+      "confluence_passed": false,
+      "confluence_score": 4,
+      "confirms_passed": 3,
+      "categories": {
+        "trend": true,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": true,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "NESTLEIND",
+      "sector": "FMCG",
+      "ltp": 1325.5999755859375,
+      "confluence_passed": false,
+      "confluence_score": 4,
+      "confirms_passed": 3,
+      "categories": {
+        "trend": true,
+        "breakout_volume": false,
+        "momentum": true,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
       "symbol": "SUNPHARMA",
       "sector": "Pharma",
-      "ltp": 2088.800048828125,
+      "ltp": 2162.60009765625,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -280,7 +261,7 @@
     {
       "symbol": "TECHM",
       "sector": "IT",
-      "ltp": 938.7999877929688,
+      "ltp": 947.4500122070312,
       "confluence_passed": false,
       "confluence_score": 4,
       "confirms_passed": 3,
@@ -297,9 +278,66 @@
       "blocked_reasons": []
     },
     {
+      "symbol": "BAJAJFINSV",
+      "sector": "Financials",
+      "ltp": 1867.699951171875,
+      "confluence_passed": false,
+      "confluence_score": 3,
+      "confirms_passed": 2,
+      "categories": {
+        "trend": true,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "COALINDIA",
+      "sector": "Energy",
+      "ltp": 390.1000061035156,
+      "confluence_passed": false,
+      "confluence_score": 3,
+      "confirms_passed": 3,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": true,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "GRASIM",
+      "sector": "Cement",
+      "ltp": 3155.0,
+      "confluence_passed": false,
+      "confluence_score": 3,
+      "confirms_passed": 2,
+      "categories": {
+        "trend": true,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
       "symbol": "HCLTECH",
       "sector": "IT",
-      "ltp": 1441.5999755859375,
+      "ltp": 1437.5999755859375,
       "confluence_passed": false,
       "confluence_score": 3,
       "confirms_passed": 3,
@@ -316,9 +354,28 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "ICICIBANK",
-      "sector": "Banking",
-      "ltp": 1656.0,
+      "symbol": "HINDUNILVR",
+      "sector": "FMCG",
+      "ltp": 2163.699951171875,
+      "confluence_passed": false,
+      "confluence_score": 3,
+      "confirms_passed": 3,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": true,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "ITC",
+      "sector": "FMCG",
+      "ltp": 303.25,
       "confluence_passed": false,
       "confluence_score": 3,
       "confirms_passed": 2,
@@ -337,7 +394,7 @@
     {
       "symbol": "M&M",
       "sector": "Auto",
-      "ltp": 3466.10009765625,
+      "ltp": 3462.60009765625,
       "confluence_passed": false,
       "confluence_score": 3,
       "confirms_passed": 2,
@@ -354,17 +411,17 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "MARUTI",
-      "sector": "Auto",
-      "ltp": 13477.0,
+      "symbol": "POWERGRID",
+      "sector": "Energy",
+      "ltp": 268.29998779296875,
       "confluence_passed": false,
       "confluence_score": 3,
-      "confirms_passed": 3,
+      "confirms_passed": 2,
       "categories": {
-        "trend": false,
+        "trend": true,
         "breakout_volume": false,
         "momentum": false,
-        "relative_strength": true,
+        "relative_strength": false,
         "trend_strength": true,
         "sentiment": true
       },
@@ -375,7 +432,7 @@
     {
       "symbol": "TCS",
       "sector": "IT",
-      "ltp": 2488.10009765625,
+      "ltp": 2506.300048828125,
       "confluence_passed": false,
       "confluence_score": 3,
       "confirms_passed": 3,
@@ -394,7 +451,7 @@
     {
       "symbol": "TATACONSUM",
       "sector": "FMCG",
-      "ltp": 1148.9000244140625,
+      "ltp": 1168.199951171875,
       "confluence_passed": false,
       "confluence_score": 3,
       "confirms_passed": 2,
@@ -411,9 +468,47 @@
       "blocked_reasons": []
     },
     {
+      "symbol": "ADANIENT",
+      "sector": "Conglomerate",
+      "ltp": 2392.89990234375,
+      "confluence_passed": false,
+      "confluence_score": 2,
+      "confirms_passed": 2,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
       "symbol": "ASIANPAINT",
       "sector": "Consumer",
-      "ltp": 2561.39990234375,
+      "ltp": 2549.10009765625,
+      "confluence_passed": false,
+      "confluence_score": 2,
+      "confirms_passed": 2,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "AXISBANK",
+      "sector": "Banking",
+      "ltp": 1417.800048828125,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -432,7 +527,7 @@
     {
       "symbol": "BAJAJ-AUTO",
       "sector": "Auto",
-      "ltp": 10330.0,
+      "ltp": 10394.0,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -451,26 +546,7 @@
     {
       "symbol": "BAJFINANCE",
       "sector": "Financials",
-      "ltp": 1079.0999755859375,
-      "confluence_passed": false,
-      "confluence_score": 2,
-      "confirms_passed": 2,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "sector": "Financials",
-      "ltp": 1851.0,
+      "ltp": 1083.5999755859375,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -489,26 +565,7 @@
     {
       "symbol": "BHARTIARTL",
       "sector": "Telecom",
-      "ltp": 2034.4000244140625,
-      "confluence_passed": false,
-      "confluence_score": 2,
-      "confirms_passed": 2,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "COALINDIA",
-      "sector": "Energy",
-      "ltp": 386.70001220703125,
+      "ltp": 2013.800048828125,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -527,7 +584,7 @@
     {
       "symbol": "DRREDDY",
       "sector": "Pharma",
-      "ltp": 1390.800048828125,
+      "ltp": 1377.5,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -544,9 +601,28 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "GRASIM",
-      "sector": "Cement",
-      "ltp": 3116.39990234375,
+      "symbol": "ICICIBANK",
+      "sector": "Banking",
+      "ltp": 1647.199951171875,
+      "confluence_passed": false,
+      "confluence_score": 2,
+      "confirms_passed": 2,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": true,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "INDIGO",
+      "sector": "Aviation",
+      "ltp": 5590.0,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -565,7 +641,7 @@
     {
       "symbol": "INFY",
       "sector": "IT",
-      "ltp": 1100.800048828125,
+      "ltp": 1101.699951171875,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -582,47 +658,9 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "ITC",
-      "sector": "FMCG",
-      "ltp": 302.70001220703125,
-      "confluence_passed": false,
-      "confluence_score": 2,
-      "confirms_passed": 2,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "NESTLEIND",
-      "sector": "FMCG",
-      "ltp": 1302.699951171875,
-      "confluence_passed": false,
-      "confluence_score": 2,
-      "confirms_passed": 2,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": true,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "POWERGRID",
-      "sector": "Energy",
-      "ltp": 266.45001220703125,
+      "symbol": "MARUTI",
+      "sector": "Auto",
+      "ltp": 13532.0,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -641,7 +679,7 @@
     {
       "symbol": "RELIANCE",
       "sector": "Energy",
-      "ltp": 1237.699951171875,
+      "ltp": 1254.5,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -660,7 +698,7 @@
     {
       "symbol": "SBILIFE",
       "sector": "Insurance",
-      "ltp": 1820.699951171875,
+      "ltp": 1816.5999755859375,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -679,7 +717,7 @@
     {
       "symbol": "SBIN",
       "sector": "Banking",
-      "ltp": 1086.0999755859375,
+      "ltp": 1098.4000244140625,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -698,7 +736,7 @@
     {
       "symbol": "TATASTEEL",
       "sector": "Metals",
-      "ltp": 161.94000244140625,
+      "ltp": 162.0500030517578,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -715,28 +753,9 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "TITAN",
-      "sector": "Consumer",
-      "ltp": 4706.2001953125,
-      "confluence_passed": false,
-      "confluence_score": 2,
-      "confirms_passed": 1,
-      "categories": {
-        "trend": true,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": false,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
       "symbol": "TRENT",
       "sector": "Retail",
-      "ltp": 3231.699951171875,
+      "ltp": 3232.699951171875,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -755,7 +774,7 @@
     {
       "symbol": "ULTRACEMCO",
       "sector": "Cement",
-      "ltp": 12016.0,
+      "ltp": 11987.0,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -774,7 +793,7 @@
     {
       "symbol": "WIPRO",
       "sector": "IT",
-      "ltp": 187.9600067138672,
+      "ltp": 187.5,
       "confluence_passed": false,
       "confluence_score": 2,
       "confirms_passed": 2,
@@ -791,47 +810,9 @@
       "blocked_reasons": []
     },
     {
-      "symbol": "ADANIENT",
-      "sector": "Conglomerate",
-      "ltp": 2400.39990234375,
-      "confluence_passed": false,
-      "confluence_score": 1,
-      "confirms_passed": 1,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": false,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
       "symbol": "ADANIPORTS",
       "sector": "Infra",
-      "ltp": 1824.0,
-      "confluence_passed": false,
-      "confluence_score": 1,
-      "confirms_passed": 1,
-      "categories": {
-        "trend": false,
-        "breakout_volume": false,
-        "momentum": false,
-        "relative_strength": false,
-        "trend_strength": false,
-        "sentiment": true
-      },
-      "sentiment": "no sentiment data",
-      "veto_bearish_news": false,
-      "blocked_reasons": []
-    },
-    {
-      "symbol": "HINDALCO",
-      "sector": "Metals",
-      "ltp": 915.7000122070312,
+      "ltp": 1844.800048828125,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -850,7 +831,7 @@
     {
       "symbol": "JIOFIN",
       "sector": "Financials",
-      "ltp": 210.8000030517578,
+      "ltp": 209.9499969482422,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -869,7 +850,7 @@
     {
       "symbol": "JSWSTEEL",
       "sector": "Metals",
-      "ltp": 1308.0999755859375,
+      "ltp": 1315.0,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -888,7 +869,7 @@
     {
       "symbol": "NTPC",
       "sector": "Energy",
-      "ltp": 318.54998779296875,
+      "ltp": 320.0,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -907,7 +888,7 @@
     {
       "symbol": "ONGC",
       "sector": "Energy",
-      "ltp": 215.0,
+      "ltp": 218.1699981689453,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -926,7 +907,7 @@
     {
       "symbol": "SHRIRAMFIN",
       "sector": "Financials",
-      "ltp": 872.4000244140625,
+      "ltp": 869.5,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
@@ -945,7 +926,26 @@
     {
       "symbol": "TMPV",
       "sector": "Auto",
-      "ltp": 253.60000610351562,
+      "ltp": 254.9499969482422,
+      "confluence_passed": false,
+      "confluence_score": 1,
+      "confirms_passed": 1,
+      "categories": {
+        "trend": false,
+        "breakout_volume": false,
+        "momentum": false,
+        "relative_strength": false,
+        "trend_strength": false,
+        "sentiment": true
+      },
+      "sentiment": "no sentiment data",
+      "veto_bearish_news": false,
+      "blocked_reasons": []
+    },
+    {
+      "symbol": "TITAN",
+      "sector": "Consumer",
+      "ltp": 4696.0,
       "confluence_passed": false,
       "confluence_score": 1,
       "confirms_passed": 1,
